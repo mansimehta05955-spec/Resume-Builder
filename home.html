@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Home Page</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 1000px;
+      background: linear-gradient(#bfdff2, #a9b7e8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    h1 {
+      font-size: 50px;
+      color: #11337d;
+      font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    }
+
+    .card {
+      width: 1200px;
+      max-width: 95%;
+      min-height: 1200px;
+      padding: 100px;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+      position: relative;
+    }
+
+    .logo {
+      color: #11337d;
+      font-weight: 700;
+      position: fixed;
+      top: 20px;
+      left: 20px;
+    }
+
+    .Profile-icon {
+      width: 40px;
+      height: 40px;
+      border: 2px solid #11337d;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      border-radius: 50%;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .menu {
+      margin-top: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 25px;
+      width: 300px;
+      align-items: center;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .menu button {
+      padding: 15px;
+      width: 100%;
+      border-radius: 30px;
+      border: none;
+      background: #2563eb;
+      color: #fff;
+      font-weight: 600;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .profile-menu {
+      position: fixed;
+      top: 70px;
+      right: 20px;
+      width: 260px;
+      background: linear-gradient(#bfdff2, #a9b7e8);
+      color: #11337d;
+      padding: 15px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+      display: none;
+      z-index: 1000;
+    }
+    .menu button:hover {
+  transform: scale(1.05);
+}
+    .templates {
+  margin-top: 80px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.templates h2 {
+  margin-bottom: 40px;
+  color: #11337d;
+}
+.template-container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+  .template-box{
+  width:250px;
+  height:320px;
+  background:white;
+  border-radius:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.15);
+  overflow:hidden;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.template-box:hover {
+  transform: translateY(-8px);
+}
+.mini-resume{
+  display:flex;
+  width:100%;
+  height:100%;
+}
+
+.left{
+  width:35%;
+  background:#35b998;
+}
+
+.right{
+  width:65%;
+  padding:10px;
+}
+.line{
+  height:6px;
+  background:#afe7d2;
+  margin-bottom:8px;
+  border-radius:5px;
+}
+
+.big{
+  width:70%;
+}
+
+.section{
+  height:40px;
+  background:#afe7d2;
+  margin-top:10px;
+  border-radius:5px;
+}
+.mini-resume2{
+  display:flex;
+  width:100%;
+  height:100%;
+}
+
+.left2{
+  width:35%;
+  background:#1e3a8a;
+  position:relative;
+}
+
+.photo{
+  width:40px;
+  height:40px;
+  background:white;
+  border-radius:50%;
+  position:absolute;
+  top:10px;
+  left:10px;
+}
+
+.right2{
+  width:65%;
+  padding:10px;
+}
+
+.line2{
+  height:6px;
+  background:#cbd5e1;
+  margin-bottom:8px;
+  border-radius:5px;
+}
+
+.big2{
+  width:70%;
+}
+
+.section2{
+  height:40px;
+  background:#e2e8f0;
+  margin-top:10px;
+  border-radius:5px;
+}
+.mini-resume3{
+display:flex;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#c46a3c,#2f4f6f);
+color:white;
+border-radius:10px;
+overflow:hidden;
+}
+
+
+.t3-left{
+width:40%;
+padding:10px;
+}
+
+.t3-right{
+width:60%;
+padding:10px;
+}
+
+
+.t3-photo{
+width:45px;
+height:45px;
+border-radius:50%;
+background:white;
+margin-bottom:10px;
+}
+
+
+.line3{
+height:6px;
+background:rgba(255,255,255,0.7);
+margin-bottom:6px;
+border-radius:5px;
+}
+
+.small3{
+width:60%;
+}
+
+.big3{
+width:80%;
+}
+
+
+.section3{
+height:30px;
+background:rgba(255,255,255,0.4);
+margin-top:8px;
+border-radius:5px;
+}
+
+.section.small{
+height:20px;
+}
+    .profile-menu p {
+      font-size: 14px;
+      margin-bottom: 8px;
+    }
+
+    .logout-btn {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 20px;
+      background: #2563eb;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .about-us{
+background:transparent;
+padding:60px 40px;
+margin-top:60px;
+border-radius:10px;
+text-align:center;
+}
+
+.about-us h1{
+  color: #1e3a8a;
+font-size:32px;
+margin-bottom:20px;
+}
+
+.about-us p{
+max-width:700px;
+margin:auto;
+color: #1e3a8a;
+line-height:1.6;
+}
+
+.about-details{
+display:flex;
+color: #1e3a8a;
+justify-content:space-around;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.about-details div{
+width:200px;
+}
+
+.about-details h3{
+margin-bottom:10px;
+}
+
+.about-details i{
+font-size:24px;
+margin:8px;
+color: #1e3a8a;
+cursor:pointer;
+transition:0.3s;
+}
+
+.about-details i:hover{
+color:white;
+}
+  </style>
+</head>
+
+<body>
+
+  <div class="card row">
+
+    <div class="logo">◈ FOLIO</div>
+
+    <button class="Profile-icon"onclick="Profile()">
+      <i class="fa-solid fa-user"></i>
+    </button>
+
+    <div id="profileMenu" class="profile-menu">
+      <p><strong>Name:</strong> <span id="pName"></span></p>
+      <p><strong>Email:</strong> <span id="pEmail"></span></p>
+      <p><strong>Password:</strong> <span id="pPass"></span></p>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  
+    <h1 id="welcomeUser">Hello!</h1>
+    <div class="menu">
+      <button onclick="scrollToTemplates()">Template</button>
+      <button onclick="scrollToAboutus()">about us</button>
+    </div>
+    <div id="templatesSection" class="templates">
+  <h2>Choose Your Template</h2>
+<div class="template-container">
+      <div class="template-box col-12 col-md-6 col-lg-4" onclick="selectTemplate(1)">
+            <div class="mini-resume">
+    
+    <div class="left"></div>
+
+    <div class="right">
+      <div class="line big"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+
+      <div class="section"></div>
+      <div class="section"></div>
+    </div>
+
+  </div>
+      </div>
+      <div class="template-box col-12 col-md-6 col-lg-4" onclick="selectTemplate(2)">
+        <div class="mini-resume2">
+
+    <div class="left2">
+      <div class="photo"></div>
+    </div>
+
+    <div class="right2">
+      <div class="line2 big2"></div>
+      <div class="line2"></div>
+      <div class="line2"></div>
+
+      <div class="section2"></div>
+      <div class="section2"></div>
+    </div>
+
+  </div>
+      </div>
+      <div class="template-box col-12 col-md-6 col-lg-4" onclick="selectTemplate(3)">
+
+<div class="mini-resume3">
+
+  <div class="t3-left">
+
+    <div class="t3-photo"></div>
+
+    <div class="t3-contact">
+      <div class="line3 small3"></div>
+      <div class="line3 small3"></div>
+      <div class="line3 small3"></div>
+    </div>
+
+    <div class="t3-skills">
+      <div class="section3 small3"></div>
+      <div class="section3 small3"></div>
+    </div>
+
+  </div>
+
+
+  <div class="t3-right">
+
+    <div class="t3-header">
+      <div class="line3 big3"></div>
+      <div class="line3"></div>
+    </div>
+
+    <div class="section3"></div>
+
+    <div class="section3"></div>
+
+    <div class="section3"></div>
+
+  </div>
+
+</div>
+
+</div>
+</div>
+</div>
+<section class="about-us" id="about">
+
+<h1>About Us</h1>
+
+<p>
+Folio is a simple resume builder website that helps users create
+professional resumes easily. Users can choose different templates,
+edit their information, save their progress, and download their
+resume instantly.
+</p>
+
+<div class="about-details row">
+
+<div class="col-12 col-md-6 col-lg-4">
+<h3>Team</h3>
+<p>Mansi Mehta </p>
+<p>Dabhi Pj </p>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+<h3>Contact</h3>
+<p>📞+91 XXXXX XXXXX</p>
+<p>✉️foliores@gmail.com</p>
+</div>
+
+<div class="col-12 col-md-6 col-lg-4">
+<h3>Follow Us</h3>
+<a class="fa-brands fa-instagram" href="https://www.instagram.com/adhubb_?igsh=eTE1MXk4dDRtY28w"></a>
+<a class="fa-brands fa-linkedin" href="https://www.linkedin.com/in/mansi-mehta-06563037b?utm_source=share_via&utm_content=profile&utm_medium=member_androidv"></a>
+<a class="fa-brands fa-github" href="https://github.com/mansimehta05955-spec"></a>
+</div>
+
+</div>
+
+</section>
+
+  </div>
+  <script src="home.js"></script>
+</body>
+</html>

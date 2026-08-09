@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Premium Resume Template</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px 0;
+}
+.builder-container{
+  animation: fadeIn 0.6s ease;
+}
+.resume{
+  width:550px;
+  background:white;
+  display:flex;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 25px 50px rgba(0,0,0,0.25);
+}
+.left{
+  width:35%;
+  background:#35b998;
+  color:white;
+  padding:50px 30px;
+}
+.left h2{
+  border-bottom:2px solid white;
+  padding-bottom:8px;
+  margin-bottom:15px;
+  font-size:16px;
+  letter-spacing:2px;
+}
+.left p{
+  line-height:1.7;
+  font-size:14px;
+}
+.right{
+  width:65%;
+  padding:60px 50px;
+  background:#f4f7fb;
+}
+.right h1{
+  font-size:34px;
+  letter-spacing:3px;
+  color:#35b998;
+  font-weight:700;
+}
+
+.name-line{
+  width:60px;
+  height:4px;
+  background:#35b998;
+  margin:15px 0 30px 0;
+  border-radius:2px;
+}
+
+.section{
+  margin-top:30px;
+}
+
+.section h3{
+  color:#35b998;
+  border-bottom:2px solid #35b998;
+  padding-bottom:5px;
+  margin-bottom:10px;
+  font-size:16px;
+  letter-spacing:1px;
+}
+
+.section p{
+  color:#333;
+  line-height:1.7;
+  font-size:14px;
+}
+.download-btn{
+  position:fixed;
+  bottom:30px;
+  right:30px;
+  padding:14px 28px;
+  font-size:16px;
+  border:none;
+  background:#35b998;
+  color:white;
+  border-radius:50px;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.download-btn:hover{
+  background:#35b998;
+  transform:scale(1.05);
+}
+.save-btn{
+  position:fixed;
+  bottom:100px;
+  right:30px;
+  padding:14px 28px;
+  font-size:16px;
+  border:none;
+  background:#35b998;
+  color:white;
+  border-radius:50px;
+  cursor:pointer;
+  box-shadow:0 10px 25px rgba(0,0,0,0.3);
+  transition:0.3s;
+}
+
+.save-btn:hover{
+  background:#35b998;
+  transform:scale(1.05);
+}
+@keyframes fadeIn{
+  from{opacity:0; transform:scale(0.95);}
+  to{opacity:1; transform:scale(1);}
+}
+@media(max-width:900px){
+  .resume{
+    width:95%;
+    flex-direction:column;
+  }
+  .left, .right{
+    width:100%;
+  }
+}
+@media print {
+  body{
+    background:white;
+  }
+  .download-btn{
+    display:none;
+  }
+  .save-btn{
+    display: none;
+  }
+}
+
+</style>
+</head>
+
+<body data-template="t1">
+
+<div class="builder-container">
+
+<div class="resume" id="resume">
+  <div class="left">
+
+    <h2>CONTACT</h2>
+    <p contenteditable="true">
+Email: your@email.com <br>
+Phone: 9876543210 <br>
+Location: Ahmedabad, India
+    </p>
+
+    <h2 style="margin-top:40px;">SKILLS</h2>
+    <p contenteditable="true">
+HTML <br>
+CSS <br>
+JavaScript <br>
+Java <br>
+Communication Skills
+    </p>
+
+    <h2 style="margin-top:40px;">LANGUAGES</h2>
+    <p contenteditable="true">
+English <br>
+Hindi <br>
+Gujarati
+    </p>
+
+  </div>
+  <div class="right">
+
+    <h1 contenteditable="true">Your Name</h1>
+    <div class="name-line"></div>
+
+    <div class="section">
+      <h3>Profile</h3>
+      <p contenteditable="true">
+Passionate and motivated student seeking opportunities to enhance technical skills and contribute effectively to organizational growth.
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>Education</h3>
+      <p contenteditable="true">
+Bachelor of Computer Applications (BCA) <br>
+XYZ College <br>
+2022 - 2025
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>Experience</h3>
+      <p contenteditable="true">
+Web Development Intern <br>
+ABC Company <br>
+- Developed responsive websites <br>
+- Assisted in frontend development
+      </p>
+    </div>
+
+    <div class="section">
+      <h3>Projects</h3>
+      <p contenteditable="true">
+Resume Builder Website <br>
+- Built using HTML, CSS, JavaScript <br>
+- Canva-style live editing feature
+      </p>
+    </div>
+
+  </div>
+
+</div>
+
+</div>
+<button class="save-btn" onclick="saveResume()">Save Resume</button>
+<button class="download-btn" onclick="downloadResume()">Download Resume</button>
+<script src="template.js"></script>
+</body>
+</html>
